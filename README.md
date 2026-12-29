@@ -5,7 +5,7 @@ A responsive coffee shop website built using HTML, CSS, and JavaScript.
 
 ## About the Project
 ## Website Preview
-
+![Brew & Bean Mobile Version](images/mobile.png)
 ![Brew & Bean Homepage](images/homepage.png)
 
 Brew & Bean is a coffee shop website created as my first portfolio project. It provides visitors with information about the coffee shop, its menu, and contact details.
